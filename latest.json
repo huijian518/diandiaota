@@ -2,6 +2,6 @@
   "versionCode": 17,
   "versionName": "2.6",
   "notes": "1. 改名为「点掉它」，换原创图标；2. 新增应用内「检查更新」，新版本自动下载并调起安装；3. 开源（MIT）。",
-  "file": "release/diandiaota_v2.6.apk.b64",
-  "sha256": "8930c8a1833f3f560fffc511af1e3303c0aabf6c1c67ce2abd39482bc4e90e80"
+  "file": "release/diandiaota_v2.6.part1.b64,release/diandiaota_v2.6.part2.b64,release/diandiaota_v2.6.part3.b64,release/diandiaota_v2.6.part4.b64",
+  "sha256": "1155a9dd7abda34ae98fec6e0631c8bca3515df97744cc8e6878583d2566081d"
 }
