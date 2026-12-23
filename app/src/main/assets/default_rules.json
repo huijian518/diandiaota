@@ -1,0 +1,20 @@
+{
+  "global": {
+    "skipTexts": ["跳过", "跳过广告", "跳过视频", "跳过Intro", "跳过 intro"],
+    "skipRegex": [
+      "跳过\\s*\\d+\\s*(s|秒)?",
+      "跳过\\s*[（(]\\s*\\d+\\s*s?\\s*[）)]",
+      "\\d+\\s*s\\s*后\\s*跳过",
+      "广告\\s*\\d+"
+    ],
+    "skipViewId": ["skip", "ad_skip", "iv_close", "btn_skip"],
+    "popupTexts": ["暂不开启", "以后再说", "下次再说", "再想想", "关闭广告", "暂不更新"]
+  },
+  "apps": [
+    {
+      "packageName": "com.tencent.mm",
+      "skipTexts": ["跳过"],
+      "popupTexts": ["暂不"]
+    }
+  ]
+}

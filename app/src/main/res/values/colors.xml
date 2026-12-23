@@ -1,0 +1,12 @@
+<resources>
+    <color name="bg">#F2F4F3</color>
+    <color name="card">#FFFFFF</color>
+    <color name="primary">#2E9E5B</color>
+    <color name="primary_dark">#1F8A4A</color>
+    <color name="text_main">#1A1A1A</color>
+    <color name="text_sub">#6B7280</color>
+    <color name="badge_on_bg">#E6F4EC</color>
+    <color name="badge_on_text">#1F8A4A</color>
+    <color name="badge_off_bg">#EEEEEE</color>
+    <color name="badge_off_text">#6B7280</color>
+</resources>
